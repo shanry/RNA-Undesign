@@ -23,10 +23,22 @@ Motifs of length up to 14 (excluding motifs with external loops for comparison w
 - [Designable motifs of length up to 14](data/motifs_maxlen14_no_external/short14_designable_dg0.txt)
 - [Undesignable motifs of length up to 14](data/motifs_maxlen14_no_external/short14_undesignable_dg0.txt)
 
+Motifs of length up to 14 with external loops (not covered by CountingDesign):
+- [Designable motifs with external loops (17034)](data/motifs_maxlen14_with_external/short14_external_designable_dg0.txt)
+- [Undesignable motifs with external loops (53300)](data/motifs_maxlen14_with_external/short14_external_undesignable_dg0.txt)
+
 ## Results
-Detailed results for undesignable motifs of length up to 14: 
+Detailed results for undesignable motifs of length up to 14 (without external loops): 
 - [All motifs (4561)](data/motifs_maxlen14_no_external/results.all.csv)
 - [Unique motifs (1805) by rotational invariance](data/motifs_maxlen14_no_external/results.uniq.csv)
+
+Minimal undesignable motifs of length up to 14 with external loops: 53300 in total, all unique (motifs with external loops have no rotational variants).
+- [Undesignable motifs with external loops (53300)](data/motifs_maxlen14_with_external/short14_external_undesignable_dg0.txt)
+
+| Motifs of length ≤ 14 | #minimal undesignable (total) | #minimal undesignable (unique) | #designable |
+|---|---:|---:|---:|
+| without external loops | 4561 | 1805 | 6325 |
+| with external loops | 53300 | 53300 | 17034 |
 
 ## Dependencies
 - GCC 7 or above (with C++17 and OpenMP support)
